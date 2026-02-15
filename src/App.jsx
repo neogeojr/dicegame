@@ -7,6 +7,7 @@ function App() {
   return (
     <div className="App">
       <Dice numDice={9} maxValue={6} />
+      <Dice numDice={3} maxValue={10} title="Second Game" />
     </div>
   );
 }
